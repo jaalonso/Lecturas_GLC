@@ -93,6 +93,17 @@ its content.
 
 ** Noviembre 2026
 
+*** 30-Nov-26
++ [[https://criticalthinking.de5.net][Qedium: Browser-native Lean 4 IDE]]. #LeanProver #LeanLang #ITP
++ [[https://github.com/lefttosolve2/open-math-agents][Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research]]. #LeanProver #LeanLang #ITP #AI4Math
++ [[https://youtu.be/05H239jZD8E][WTF is Lean? A step-by-step first proof]]. ~ Mihai Nica. #LeanProver #LeanLang #ITP #Math
++ [[https://youtu.be/IRJDwtAreB4][The proof too big to read]]. ~ Kevin Hartnett. #LeanProver #LeanLang #ITP #AI4Math #AI #Math
++ [[https://proofsandprompts.com/2026/11/27/proofs-programs-and-comprehensibility/][Proofs, programs, and comprehensibility]]. ~ Stan Letovsky. #AI4Math
++ [[https://jaalonso.github.io/calculemus/posts/2026/11/30-extraccion_de_frecuentes][Reto 34 de Lean 4: Si P se cumple infinitamente, hay una extracción donde siempre se cumple]]. #LeanProver #LeanLang #Matemáticas #RetoLean4
++ [[https://jaalonso.github.io/calculemus/en/posts/2026/11/30-extraccion_de_frecuentes][Lean 4 challenge 34: If P holds infinitely often, there is an extraction along which it always holds]]. #LeanProver #LeanLang #Math #Lean4Challenge
++ [[https://jaalonso.github.io/vestigium/posts/2026/11/30-weekly_reads][Lecturas de la semana: 23 nov – 30 nov 2026]]. #AI #AI4Math #FormalVerification #HOL_Light #IsabelleHOL #ITP #Lean4Challenge #LeanProver #LLMs #Logic #Math #Nqthm #RetoLean4 #Rocq
++ [[https://jaalonso.github.io/vestigium/en/posts/2026/11/30-weekly_reads][Weekly reads: Nov 23 – Nov 30, 2026]]. #AI #AI4Math #FormalVerification #HOL_Light #IsabelleHOL #ITP #Lean4Challenge #LeanProver #LLMs #Logic #Math #Nqthm #RetoLean4 #Rocq
+
 *** 27-Nov-26
 + [[https://jaalonso.github.io/calculemus/posts/2026/11/27-orbitas-extracciones][Reto 33 de Lean 4: Si n < φ(n) para todo n, entonces la órbita de φ es una función de extracción]]. #LeanProver #LeanLang #Matemáticas #RetoLean4
 + [[https://jaalonso.github.io/calculemus/en/posts/2026/11/27-orbitas-extracciones][Lean 4 challenge 33: If n < φ(n) for all n, then the orbit of φ is an extraction function]]. #LeanProver #LeanLang #Math #Lean4Challenge
