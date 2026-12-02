@@ -11,6 +11,7 @@ its content.
 
 * Content                                                                      :TOC:
 - [[#lecturas-del-año-2026][Lecturas del año 2026]]
+  - [[#diciembre-2026][Diciembre 2026]]
   - [[#noviembre-2026][Noviembre 2026]]
   - [[#octubre-2026][Octubre 2026]]
   - [[#septiembre-2026][Septiembre 2026]]
@@ -90,6 +91,11 @@ its content.
 - [[#lecturas-anteriores][Lecturas anteriores]]
 
 * Lecturas del año 2026
+
+** Diciembre 2026
+
+*** 01-Dic-26
++ [[https://little-leaner.org][The Little Leaner (Dependent types and proofs in Lean 4, one question at a time)]]. ~ Volodymyr Pavlyshyn. #LeanProver #LeanLang #ITP
 
 ** Noviembre 2026
 
