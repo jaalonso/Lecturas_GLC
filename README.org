@@ -94,6 +94,9 @@ its content.
 
 ** Diciembre 2026
 
+*** 02-Dic-26
++ [[https://www.mdpi.com/2073-431X/15/12/876/pdf][Formal modeling and verification of value-list B+ trees in Coq]]. ~ Xuejian Li, Kai Lin. #CoqProver #RocqProver #ITP
+
 *** 01-Dic-26
 + [[https://little-leaner.org][The Little Leaner (Dependent types and proofs in Lean 4, one question at a time)]]. ~ Volodymyr Pavlyshyn. #LeanProver #LeanLang #ITP
 
