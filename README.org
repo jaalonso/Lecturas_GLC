@@ -94,6 +94,15 @@ its content.
 
 ** Diciembre 2026
 
+*** 03-Dic-26
++ [[https://www.andrew.cmu.edu/user/avigad/Talks/Italy-smaller.pdf][The future of mathematics]]. ~ Jeremy Avigad. #AI4Math #AI #Math #LeanProver
++ [[https://www.youtube.com/live/-7lkWWYNkN4][The future of mathematics (video)]]. ~ Jeremy Avigad. #AI4Math #AI #Math #LeanProver
++ [[https://proofsandprompts.com/2026/12/02/let-us-not-become-strangers-to-mathematics/][Let us not become strangers to Mathematics]]. ~ Arpan Sadhukhan. #AI4Math #AI #Math
++ [[https://spectrum.ieee.org/riemann-ai-proof][The proof that shook mathematics (AI proof of the Riemann hypothesis raises questions about what constitutes a proof)]]. ~ Benjamin Skuse. #AI4Math #AI #Math
++ [[https://theconversation.com/how-do-mathematicians-verify-a-proof-developments-in-ai-are-disrupting-a-centuries-old-process-298073][How do mathematicians verify a proof? Developments in AI are disrupting a centuries‑old process]]. ~ Courtney Gibbons. #AI4Math #AI #Math
++ [[https://www.gaussianos.com/el-dia-en-el-que-las-matematicas-cambiaron-para-siempre/][El día en el que las matemáticas cambiaron para siempre]]. ~ Miguel Ángel Morales. #AI4Math #AI #Math
++ [[https://youtu.be/e0MuorbiZ5s][¿La IA ha acabado con las matemáticas?]]. Eduardo Sáenz de Cabezón. #AI4Math #AI #Math
+
 *** 02-Dic-26
 + [[https://www.mdpi.com/2073-431X/15/12/876/pdf][Formal modeling and verification of value-list B+ trees in Coq]]. ~ Xuejian Li, Kai Lin. #CoqProver #RocqProver #ITP
 
