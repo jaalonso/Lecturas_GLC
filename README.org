@@ -94,6 +94,18 @@ its content.
 
 ** Diciembre 2026
 
+*** 04-Dic-26
++ [[https://youtube.com/playlist?list=PLOe5AYv8oePg][Both Doors: a course in Lean 4 for developers and for mathematicians]]. #LeanProver #LeanLang #ITP #Math
++ [[https://www.joachim-breitner.de/blog/820-Riemann_con_leche][Riemann con leche]]. ~ Joachim Breitner. #LeanProver #LeanLang #ITP #AI4Math #AI #Math
++ [[https://www.nature.com/articles/d41586-026-03876-5][What is Lean? A guide to the software verifying AI maths breakthroughs]]. ~ Kaia Glickman. #LeanProver #LeanLang #ITP #Math
++ [[https://arxiv.org/abs/2611.36474][A verified implementation of the L*-algorithm in Lean]]. ~ Dominik Mascherbauer, Bernhard K. Aichernig. #LeanProver #LeanLang #ITP
++ [[https://jaalonso.github.io/calculemus/posts/2026/12/04-huecos_no_cauchy/][Reto 35 de Lean 4: Existencia de huecos ordenados en sucesiones que no son de Cauchy]]. #LeanProver #LeanLang #Matemáticas #RetoLean4
++ [[https://jaalonso.github.io/calculemus/en/posts/2026/12/04-huecos_no_cauchy/][Lean 4 challenge 35: Existence of ordered gaps in non-Cauchy sequences]]. #LeanProver #LeanLang #Math #Lean4Challenge
++ [[https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof][Inside the global effort to make sense of AI’s massive Riemann proof (How an ad hoc alliance of mathematicians raced to verify and prune its 17 million lines of code)]]. ~ Zack Savitsky. #LeanProver #LeanLang #ITP #AI4Math #AI #Math
++ [[https://alessandrocoglio.info/acl2-2026.pdf][Inductive definitions via inference rules in ACL2]]. ~ Alessandro Coglio, Grant Jurgensen. #ACL2 #ITP
++ [[https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/][Who owns the embedding of your mathematics?]]. ~ Paul-Olivier Dehaye. #AI4Math #AI #Math
++ [[https://proofsandprompts.com/2026/12/03/the-second-crisis-of-mathematics/][The second crisis of mathematics]]. ~ Anton Steinfadt. #AI4Math #AI #Math
+
 *** 03-Dic-26
 + [[https://www.andrew.cmu.edu/user/avigad/Talks/Italy-smaller.pdf][The future of mathematics]]. ~ Jeremy Avigad. #AI4Math #AI #Math #LeanProver
 + [[https://www.youtube.com/live/-7lkWWYNkN4][The future of mathematics (video)]]. ~ Jeremy Avigad. #AI4Math #AI #Math #LeanProver
