@@ -94,6 +94,14 @@ its content.
 
 ** Diciembre 2026
 
+*** 06-Dic-26
++ [[https://github.com/google-deepmind/formal-papers][Formal Papers: an open collection of machine-checked mathematical and computer science formalizations in Lean 4, built on PaperLib]]. #LeanProver #LeanLang #AI4Math #AI #Math
++ [[https://isa-afp.org/entries/Theorema_Egregium.html][Theorema egregium for regular surface patches (in Isabelle/HOL)]]. ~ Arthur Freitas Ramos, David Barros Hulak, Ruy Jose Guerra Barretto de Queiroz. #IsabelleHOL #ITP #Math
++ [[https://claes542.github.io/RealMolecule/math_education_after_ai.pdf][Mathematics education when formal mathematics is automated]]. ~ Claes Johnson. #AI4Math #AI #Math
++ [[https://arxiv.org/abs/2611.29811][Notes on generative AI for mathematical research]]. ~ Shurui Liu. #AI4Math #AI #Math
++ [[https://proofsandprompts.com/2026/12/05/a-living-scientific-record/][A living scientific record]]. ~ Massimiliano Gubinelli. #AI4Math
++ [[https://proofsandprompts.com/2026/12/04/what-ai-can-do-for-math-a-deep-clean-up-and-a-big-cultural-change/][What AI can do for math: a deep clean-up and a big cultural change]]. ~ Alice Barbora Tumpach. #AI4Math
+
 *** 04-Dic-26
 + [[https://youtube.com/playlist?list=PLOe5AYv8oePg][Both Doors: a course in Lean 4 for developers and for mathematicians]]. #LeanProver #LeanLang #ITP #Math
 + [[https://www.joachim-breitner.de/blog/820-Riemann_con_leche][Riemann con leche]]. ~ Joachim Breitner. #LeanProver #LeanLang #ITP #AI4Math #AI #Math
