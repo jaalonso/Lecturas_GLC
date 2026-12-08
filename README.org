@@ -94,6 +94,20 @@ its content.
 
 ** Diciembre 2026
 
+*** 07-Dic-26
++ [[https://arxiv.org/abs/2612.04412][Small Ramsey numbers in Lean]]. ~ Mayank Kejriwal. #LeanProver #LeanLang #ITP #Math
++ [[https://www.preprints.org/frontend/manuscript/3e3466574dfc7c56d78722d1ae371dff/download_pub][The limits of machine-certified mathematics in the age of artificial intelligence: a constructive adversarial experiment in Lean 4]]. ~ Miltiadis Karazoupis. #LeanProver #LeanLang #ITP #Math
++ [[https://arxiv.org/abs/2612.05743][Treesets: Efficient finite sets with unique representations]]. ~ Grant Jurgensen. #ACL2 #ITP
++ [[https://arxiv.org/abs/2612.05741][A formal theory of algebraic field extensions]]. ~ David M. Russinoff. #ACL2 #ITP #Math
++ [[https://arxiv.org/abs/2612.05734][An alternative proof in ACL2(r) of Euler's solution to the Basel problem]]. ~ Ruben Gamboa. #ACL2 #ITP #Math
++ [[https://arxiv.org/abs/2612.05731][A mechanical proof of Stirling's approximation in ACL2(r)]]. ~ Ruben Gamboa. #ACL2 #ITP #Math
++ [[https://arxiv.org/abs/2612.05735][An integration of axiomatic set theory with ACL2]]. ~ Matt Kaufmann. #ACL2 #ITP #Math
++ [[https://www.microsiervos.com/archivo/matematicas/una-prueba-matematica-que-nadie-entiende-es-una-prueba.html][¿Una prueba matemática que sólo entiende una IA es una prueba?]]. ~ @Wicho. #AI4Math #AI #Math
++ [[https://jaalonso.github.io/calculemus/posts/2026/12/07-crecimiento_huecos_crecientes_no_cauchy/][Reto 36 de Lean 4: Crecimiento de los huecos de las sucesiones crecientes que no son de Cauchy]]. #LeanProver #LeanLang #Matemáticas #RetoLean4
++ [[https://jaalonso.github.io/calculemus/en/posts/2026/12/07-crecimiento_huecos_crecientes_no_cauchy/][Lean 4 challenge 36: Growth of the gaps of increasing non-Cauchy sequences]]. #LeanProver #LeanLang #Math #Lean4Challenge
++ [[https://jaalonso.github.io/vestigium/posts/2026/12/07-weekly_reads/][Lecturas de la semana: 30 nov – 6 dic 2026]]. #ACL2 #AI #AI4Math #CoqProver #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Math #RetoLean4 #RocqProver
++ [[https://jaalonso.github.io/vestigium/en/posts/2026/12/07-weekly_reads/][Weekly reads: Nov 30 – Dic 6, 2026]].  #ACL2 #AI #AI4Math #CoqProver #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Math #RetoLean4 #RocqProver
+
 *** 06-Dic-26
 + [[https://github.com/google-deepmind/formal-papers][Formal Papers: an open collection of machine-checked mathematical and computer science formalizations in Lean 4, built on PaperLib]]. #LeanProver #LeanLang #AI4Math #AI #Math
 + [[https://isa-afp.org/entries/Theorema_Egregium.html][Theorema egregium for regular surface patches (in Isabelle/HOL)]]. ~ Arthur Freitas Ramos, David Barros Hulak, Ruy Jose Guerra Barretto de Queiroz. #IsabelleHOL #ITP #Math
