@@ -94,6 +94,12 @@ its content.
 
 ** Diciembre 2026
 
+*** 08-Dic-26
++ [[https://hal.science/hal-05864536/document][formalize-paper: an open-source tool for formalizing research papers in Lean on an ordinary computer]]. ~ Runtian Zhou, Xichen Tang. #LeanProver #LeanLang #ITP #Math
++ [[https://josephtoobysmith.com/Slides/Pittsburg/Pittsburg2026.pdf][Physlib: A community-run library of formalized physics]]. ~ Joseph Tooby-Smith. #LeanProver #LeanLang #ITP #Physics
++ [[https://rct.cit.tum.de/_assets/paper.CbDoEbpK.pdf][Coexistential proofs (showing existence, one step at a time)]]. ~ Arthur Correnson. #RocqProver #ITP
++ [[https://pozzi.dev/posts/teaching-with-emacs/][Teaching programming using Emacs]]. ~ Fabio Pozzi. #Emacs
+
 *** 07-Dic-26
 + [[https://arxiv.org/abs/2612.04412][Small Ramsey numbers in Lean]]. ~ Mayank Kejriwal. #LeanProver #LeanLang #ITP #Math
 + [[https://www.preprints.org/frontend/manuscript/3e3466574dfc7c56d78722d1ae371dff/download_pub][The limits of machine-certified mathematics in the age of artificial intelligence: a constructive adversarial experiment in Lean 4]]. ~ Miltiadis Karazoupis. #LeanProver #LeanLang #ITP #Math
