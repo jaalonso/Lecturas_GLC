@@ -94,6 +94,12 @@ its content.
 
 ** Diciembre 2026
 
+*** 09-Dic-26
++ [[https://youtu.be/phJuX__-a5Q][When can we trust a proof the computer has checked?]]. ~ Jeremy Avigad. #LeanProver #LeanLang #ITP
++ [[https://www.leanmath.ai/][Lean and Mathematics: A practical introduction to Lean as a programming language and proof assistant]]. ~ Adrien Lemercier. #LeanProver #LeanLang #ITP #Math
++ [[https://rodrigogribeiro.github.io/pt/blog/2026/teoremas-de-ponto-fixo/][Teoremas de ponto fixo e suas aplicações: Knaster–Tarski e Banach em Agda]]. ~ Rodrigo Geraldo Ribeiro. #Agda #ITP #Math
++ [[https://rodrigogribeiro.github.io/blog/2026/fixed-point-theorems/][Fixed-point theorems and their applications: Knaster–Tarski and Banach in Agda]]. ~ Rodrigo Geraldo Ribeiro. #Agda #ITP #Math
+
 *** 08-Dic-26
 + [[https://hal.science/hal-05864536/document][formalize-paper: an open-source tool for formalizing research papers in Lean on an ordinary computer]]. ~ Runtian Zhou, Xichen Tang. #LeanProver #LeanLang #ITP #Math
 + [[https://josephtoobysmith.com/Slides/Pittsburg/Pittsburg2026.pdf][Physlib: A community-run library of formalized physics]]. ~ Joseph Tooby-Smith. #LeanProver #LeanLang #ITP #Physics
