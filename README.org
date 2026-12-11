@@ -94,6 +94,12 @@ its content.
 
 ** Diciembre 2026
 
+*** 10-Dic-26
++ [[https://wellecks.com/data/welleck2026_lean_tutorial.pdf][Lean for machine learning researchers]]. ~ Sean Welleck. #LeanProver #LeanLang #AI
++ [[https://youtu.be/kV598ytepMI][Lean for machine learning researchers (Video)]]. ~ Sean Welleck. #LeanProver #LeanLang #AI
++ [[https://jjhym.com.mx/files/preprints/2027-cpp-q0-completeness-preprint.pdf][Formalized completeness of Peter B. Andrews’ higher-order logic in Isabelle/HOL]]. ~ Asta Halkjær Boserup, Jonathan Julián Huerta y Munive, Anders Schlichtkrull. #IsabelleHOL #ITP #Logic
++ [[https://ejournal.abcollab.id/index.php/VOICE/article/view/1740/1041][Automated theorem provers and proof assistants in mathematics teaching and learning: a scoping review of tools, contexts, and evidence]]. ~ Rosidah et al. #ITP #ATP #Teaching #Logic #Math
+
 *** 09-Dic-26
 + [[https://youtu.be/phJuX__-a5Q][When can we trust a proof the computer has checked?]]. ~ Jeremy Avigad. #LeanProver #LeanLang #ITP
 + [[https://www.leanmath.ai/][Lean and Mathematics: A practical introduction to Lean as a programming language and proof assistant]]. ~ Adrien Lemercier. #LeanProver #LeanLang #ITP #Math
