@@ -94,6 +94,11 @@ its content.
 
 ** Diciembre 2026
 
+*** 11-Dic-26
++ [[https://jaalonso.github.io/calculemus/posts/2026/12/14_cauchy_si_creciente_y_acotada_superiormente][Reto 37 de Lean 4: Las sucesiones crecientes y acotadas superiormente son de Cauchy]]. #LeanProver #LeanLang #Matemáticas #RetoLean4
++ [[https://jaalonso.github.io/calculemus/en/posts/2026/12/14_cauchy_si_creciente_y_acotada_superiormente][Lean 4 challenge 37: Increasing sequences that are bounded above are Cauchy sequences]]. #LeanProver #LeanLang #Math #Lean4Challenge
++ [[https://arxiv.org/abs/2612.10728][Sets in grounded arithmetic]]. ~ Bryan Ford. #IsabelleHOL #ITP #Math
+
 *** 10-Dic-26
 + [[https://wellecks.com/data/welleck2026_lean_tutorial.pdf][Lean for machine learning researchers]]. ~ Sean Welleck. #LeanProver #LeanLang #AI
 + [[https://youtu.be/kV598ytepMI][Lean for machine learning researchers (Video)]]. ~ Sean Welleck. #LeanProver #LeanLang #AI
