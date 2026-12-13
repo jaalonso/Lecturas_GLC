@@ -94,6 +94,14 @@ its content.
 
 ** Diciembre 2026
 
+*** 12-Dic-26
++ [[https://www.sri.inf.ethz.ch/publications/yuhao26humanlean][HumanLean: Faithful Lean formalization for human proof review]]. ~ Yuhao Mao,  Chenhao Sun,  Yani Zhang,  Martin Vechev. #LeanProver #LeanLang #ITP #AI4Math #AI #Math
++ [[https://github.com/AItoBit/mathematics][Mathematics degree in Lean 4]]. #LeanProver #LeanLang #ITP #Math
++ [[https://leodemoura.github.io/static/vericodegen-2026/][Scaling Lean for mathematics and software verification]]. ~ Leonardo de Moura. #LeanProver #LeanLang #ITP #Math
++ [[https://youtu.be/7xzu-YHGjUA][The future of mathematical discovery, verification and proof in the age of AI]]. ~ Ken Ono. #AI4Math #AI #Math #LeanProver #LeanLang
++ [[https://lawrencecpaulson.github.io/2026/12/11/Brain_Surgery.html][On conducting brain surgery]]. ~ Lawrence Paulson. #IsabelleHOL #ITP
++ [[https://youtu.be/8gDHnYEI5FA][Riemann, Claude, and I (The greatest discovery in the history of mathematics)]]. ~ I.M. Postor. #AI4Math #AI #Math
+
 *** 11-Dic-26
 + [[https://jaalonso.github.io/calculemus/posts/2026/12/14_cauchy_si_creciente_y_acotada_superiormente][Reto 37 de Lean 4: Las sucesiones crecientes y acotadas superiormente son de Cauchy]]. #LeanProver #LeanLang #Matemáticas #RetoLean4
 + [[https://jaalonso.github.io/calculemus/en/posts/2026/12/14_cauchy_si_creciente_y_acotada_superiormente][Lean 4 challenge 37: Increasing sequences that are bounded above are Cauchy sequences]]. #LeanProver #LeanLang #Math #Lean4Challenge
