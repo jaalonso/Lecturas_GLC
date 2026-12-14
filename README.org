@@ -94,6 +94,10 @@ its content.
 
 ** Diciembre 2026
 
+*** 13-Dic-26
++ [[https://arxiv.org/abs/2612.13952][Primes between consecutive cubes in Lean]]. ~ Dian Chen. #LeanProver #LeanLang #ITP #AI4Math
++ [[https://proofsandprompts.com/2026/12/13/what-can-we-take-from-a-long-ai-proof/][What can we take from a long AI proof?]]. #AI4Math
+
 *** 12-Dic-26
 + [[https://www.sri.inf.ethz.ch/publications/yuhao26humanlean][HumanLean: Faithful Lean formalization for human proof review]]. ~ Yuhao Mao,  Chenhao Sun,  Yani Zhang,  Martin Vechev. #LeanProver #LeanLang #ITP #AI4Math #AI #Math
 + [[https://github.com/AItoBit/mathematics][Mathematics degree in Lean 4]]. #LeanProver #LeanLang #ITP #Math
