@@ -94,6 +94,17 @@ its content.
 
 ** Diciembre 2026
 
+*** 14-Dic-26
++ [[https://theconversation.com/non-lia-na-pas-encore-tue-les-maths-298647][Non, l’IA n’a pas (encore) tué les maths]]. ~ Antoine Gloria. #AI4Math
++ [[https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/][The AI avalanche continues to sweep over math]]. ~ Konstantin Kakaes. #AI4Math
++ [[https://galoisrepresentations.org/2026/12/12/the-future-of-math/][The future of math]]. #AI4Math
++ [[https://arxiv.org/abs/2612.15070][The risk of an AI religion in mathematics]]. ~ Carlo Gasbarri. #AI4Math
++ [[https://jaalonso.github.io/calculemus/en/posts/2026/12/14-la_opuesta_es_de_cauchy][Lean 4 challenge 38: If a sequence is Cauchy, then its negative is also Cauchy]]. #LeanProver #LeanLang #Math #Lean4Challenge
++ [[https://jaalonso.github.io/calculemus/posts/2026/12/14-la_opuesta_es_de_cauchy][Reto 38 de Lean 4: Si una sucesión es de Cauchy, entonces su opuesta también lo es]]. #LeanProver #LeanLang #Matemáticas #RetoLean4
++ [[https://github.com/AItoBit/algorithms-in-lean4][Algorithms in Lean 4]]. #LeanProver #LeanLang #CompSci #Algorithms
++ [[https://jaalonso.github.io/vestigium/posts/2026/12/14-weekly_reads/][Lecturas de la semana: 7 dic – 13 dic 2026]]. #ACL2 #Agda #AI #AI4Math #Emacs #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Logic #Math #Physics #RetoLean4 #RocqProver
++ [[https://jaalonso.github.io/vestigium/en/posts/2026/12/14-weekly_reads/][Weekly reads: Dic 7 – Dic 13, 2026]]. #ACL2 #Agda #AI #AI4Math #Emacs #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Logic #Math #Physics #RetoLean4 #RocqProver
+
 *** 13-Dic-26
 + [[https://arxiv.org/abs/2612.13952][Primes between consecutive cubes in Lean]]. ~ Dian Chen. #LeanProver #LeanLang #ITP #AI4Math
 + [[https://proofsandprompts.com/2026/12/13/what-can-we-take-from-a-long-ai-proof/][What can we take from a long AI proof?]]. #AI4Math
