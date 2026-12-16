@@ -94,6 +94,10 @@ its content.
 
 ** Diciembre 2026
 
+*** 15-Dic-26
++ [[https://certxiv.org/pdf/zenodo:23653175.pdf][Classical plane geometry by coordinate certificates: Desargues, Monge, Simson, Napoleon and Lami in Lean 4]]. ~ Josh Bald. #LeanProver #LeanLang #Math
++ [[https://web.mat.upc.edu/joaquim.puig/posts/algunes_referencies_en_lean/][Algunes referències en Lean (una llista de recursos que podem fer servir per aprendre Lean4 per a matemàtiques)]]. ~ Joaquim Puig. #LeanProver #LeanLang #Math
+
 *** 14-Dic-26
 + [[https://theconversation.com/non-lia-na-pas-encore-tue-les-maths-298647][Non, l’IA n’a pas (encore) tué les maths]]. ~ Antoine Gloria. #AI4Math
 + [[https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/][The AI avalanche continues to sweep over math]]. ~ Konstantin Kakaes. #AI4Math
