@@ -94,6 +94,12 @@ its content.
 
 ** Diciembre 2026
 
+*** 16-Dic-26
++ [[https://afm.episciences.org/20432][Synthetic differential geometry in Lean]]. ~ Riccardo Brasca, Gabriella Clemente. #LeanProver #LeanLang #Math
++ [[https://afm.episciences.org/20508][The continuous functional calculus in Lean]]. ~ Anatole Dedecker, Jireh Loreaux. #LeanProver #LeanLang #Math
++ [[https://jaalonso.github.io/calculemus/indice-tematico/][Índice temático de Calculemus, con los ejercicios de demostración en Lean 4 e Isabelle/HOL organizados por materias]]. #LeanProver #LeanLang #IsabelleHOL #Math
++ [[https://jaalonso.github.io/calculemus/en/thematic-index/][Thematic index of Calculemus: proof exercises in Lean 4 and Isabelle/HOL, organized by subject]]. #LeanProver #LeanLang #IsabelleHOL #Math
+
 *** 15-Dic-26
 + [[https://certxiv.org/pdf/zenodo:23653175.pdf][Classical plane geometry by coordinate certificates: Desargues, Monge, Simson, Napoleon and Lami in Lean 4]]. ~ Josh Bald. #LeanProver #LeanLang #Math
 + [[https://web.mat.upc.edu/joaquim.puig/posts/algunes_referencies_en_lean/][Algunes referències en Lean (una llista de recursos que podem fer servir per aprendre Lean4 per a matemàtiques)]]. ~ Joaquim Puig. #LeanProver #LeanLang #Math
