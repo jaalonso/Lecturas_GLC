@@ -94,6 +94,9 @@ its content.
 
 ** Diciembre 2026
 
+*** 17-Dic-26
++ [[https://lean.mathematik.uni-freiburg.de/pg/][The probability game]]. ~ Peter Pfaffelhuber. #LeanProver #LeanLang #Math
+
 *** 16-Dic-26
 + [[https://afm.episciences.org/20432][Synthetic differential geometry in Lean]]. ~ Riccardo Brasca, Gabriella Clemente. #LeanProver #LeanLang #Math
 + [[https://afm.episciences.org/20508][The continuous functional calculus in Lean]]. ~ Anatole Dedecker, Jireh Loreaux. #LeanProver #LeanLang #Math
