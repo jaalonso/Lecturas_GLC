@@ -94,6 +94,27 @@ its content.
 
 ** Diciembre 2026
 
+*** 20-Dic-26
++ [[https://arxiv.org/abs/2612.26449v1][A Lean proof of the Brocard-Ramanujan conjecture]]. ~ Florent Tariolle. #LeanProver #LeanLang #ITP #Math
++ [[https://arxiv.org/abs/2612.18470v1][Formalising computability and complexity theory in interactive theorem provers: models, methods, and emerging directions]]. ~ Setareh Harfi, Hadi Shafei. #RocqProver #IsabelleHOL #LeanProver #LeanLang
++ [[https://platform.openjournals.nl/PAC/article/download/28678/30109][Formalising Aristotle’s modal syllogistic in Isabelle/HOL]]. ~ Karol Wapniarski. #IsabelleHOL #ITP #Logic
++ [[https://cacm.acm.org/opinion/what-will-come-last-math-or-computing][What will come last, math or computing? (Recent developments in AI suggest the end of mathematics as we know it)]]. ~ Moshe Y. Vardi. #AI4Math #Logic #Math #CompSci
+
+*** 18-Dic-26
++ [[https://jaalonso.github.io/calculemus/posts/2026/12/18-cauchy_si_decreciente_y_acotada_inferiormente][Reto 39 de Lean 4: Las sucesiones decrecientes y acotadas inferiormente son de Cauchy]]. #LeanProver #LeanLang #Matemáticas #RetoLean4
++ [[https://jaalonso.github.io/calculemus/en/posts/2026/12/18-cauchy_si_decreciente_y_acotada_inferiormente][Lean 4 challenge 39: Decreasing sequences that are bounded below are Cauchy]]. #LeanProver #LeanLang #Math #Lean4Challenge
++ [[https://simonjohnthompson.github.io/haskellcraft/lean/][Mechanical proof for Haskell programs: a companion in Lean]]. ~ SimonThompson. #LeanProver #LeanLang #ITP #Haskell #FunctionalProgramming
++ [[https://www.galois.com/articles/lean-to-isabelle][Lean → Isabelle: Galois’s Dan Matichuk demonstrates the path to an interoperable Formal Methods ecosystem]]. #LeanProver #LeanLang #ITP #IsabelleHOL
++ [[https://github.com/AItoBit/physics-degree-in-lean4][Physics Degree in Lean 4]]. ~ AItoBit. #LeanProver #LeanLang #Physics
++ [[https://isa-afp.org/entries/Ehrenfeucht_Fraisse_Games.html][Ehrenfeucht-Fraïssé games for first-order logic (in Isabelle/HOL)]]. ~ Hrishikesh Khade. #IsabelleHOL #ITP #Math
++ [[https://rodrigogribeiro.github.io/blog/2026/constructing-the-integers/][Constructing the number systems in Agda, part 1: the integers]]. ~ Rodrigo Geraldo Ribeiro. #Agda #ITP #Math
++ [[https://www.science.org/content/article/breakthrough-2026][Math’s metamorphosis (The AI revolution in math is Science’s 2026 Breakthrough of the Year)]]. ~ Tom Howarth. #AI4Math #AI #Math
++ [[https://defensesindepth.bio/quantifying-the-mathocalypse/][Quantifying the mathocalypse]]. ~ Damon Binder. #AI4Math #AI #Math
++ [[https://defensesindepth.bio/mathocalypse-tracker/][Mathocalypse tracker: 41 of the top 100 open math problems at the start of 2026 have now been solved (Last updated December 17, 2026)]]. ~ Damon Binder. #AI4Math #AI #Math
++ [[https://institucional.us.es/blogimus/2026/12/apocalipsis-matematico-i/][Apocalipsis matemático, I]]. ~ Juan Arias de Reyna. #AI4Math #AI #Math
++ [[https://institucional.us.es/blogimus/2026/12/la-ia-llego-para-quedarse/][La IA llegó para quedarse]]. ~ Enrique Fernández Cara. #AI4Math #AI #Math
++ [[https://www.microsiervos.com/archivo/matematicas/mateapocalipsis-seguimiento-problemas-matematicos.html][¡El mateapocalipsis va a llegar! ~ @Alvy]]. #AI4Math #AI #Math
+
 *** 17-Dic-26
 + [[https://lean.mathematik.uni-freiburg.de/pg/][The probability game]]. ~ Peter Pfaffelhuber. #LeanProver #LeanLang #Math
 
