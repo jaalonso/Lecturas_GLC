@@ -94,6 +94,16 @@ its content.
 
 ** Diciembre 2026
 
+*** 22-Dic-26
++ [[https://verse-lab.org/papers/Vladimir-Gladshtein-PhD.pdf][Foundations and automation for verifying monadic programs]]. ~ Vladimir Gladshtein. #LeanProver #LeanLang #ITP #FunctionalProgramming
++ [[https://brianmingus.com/papers/enormous-finite-numbers.pdf][Enormous finite numbers in Lean]]. ~ Brian Mingus. #LeanProver #LeanLang
++ [[https://isa-afp.org/entries/Unsolvable_Prime_Degree.html][Unsolvable polynomials of every prime degree (in Isabelle/HOL)]]. ~ Carles Marín. #IsabelleHOL #ITP #Math
++ [[https://isa-afp.org/entries/Gelfond_Schneider.html][The Gelfond–Schneider theorem (in Isabelle/HOL)]]. ~ Lawrence C. Paulson. #IsabelleHOL #ITP #Math
++ [[https://isa-afp.org/entries/Finite_Embedding_Bounds.html][Bounds for finite families of complex embeddings]]. ~ Lawrence C. Paulson. #IsabelleHOL #ITP #Math
++ [[https://isa-afp.org/entries/Bounded_Integer_Kernels.html][Bounded integer kernels (in Isabelle/HOL)]]. ~ Lawrence C. Paulson. #IsabelleHOL #ITP #Math
++ [[https://isa-afp.org/entries/Integer_Frieze_Rows.html][Integer frieze patterns and sign changes (in Isabelle/HOL)]]. ~ Carles Marín. #IsabelleHOL #ITP #Math
++ [[https://isa-afp.org/entries/Koenig_Edge_Colouring.html][König's edge colouring theorem (in Isabelle/HOL)]]. ~ Ari Gilchrist. #IsabelleHOL #ITP #Math
+
 *** 21-Dic-26
 + [[https://gowers.wordpress.com/2008/08/16/just-do-it-proofs/][Just-do-it proofs]]. ~ Timothy Gowers. #Math
 + [[https://jaalonso.github.io/calculemus/posts/2026/12/21-cauchy_nocreciente_nodecreciente/][Reto 40 de Lean 4: La sucesión 1/n es de Cauchy, pero no es creciente ni decreciente]]. #LeanProver #LeanLang #Matemáticas #RetoLean4
