@@ -94,6 +94,13 @@ its content.
 
 ** Diciembre 2026
 
+*** 23-Dic-26
++ [[https://arxiv.org/abs/2612.34760][Formal theorem proving with Lean world models]]. ~ Lazar Milikic et al. #LeanProver #LeanLang #AI #Math
++ [[https://isa-afp.org/entries/Kirchhoff_Matrix_Tree.html][Kirchhoff's matrix-tree theorem (in Isabelle/HOL)]]. ~ Carles Marín. #IsabelleHOL #ITP #Math
++ [[https://cacm.acm.org/opinion/the-moral-hazard-of-complexity-theoretic-assumptions/][The moral hazard of complexity-theoretic assumptions]]. ~ Moshe Y. Vardi. #CompSci
++ [[https://jaalonso.github.io/calculemus/posts/2026/12/23-subsucesion_creciente_de_sin_infinitos_picos/][Reto 41 de Lean 4: Si una sucesión no tiene infinitos picos, entonces tiene una subsucesión creciente]]. #LeanProver #LeanLang #Matemáticas #RetoLean4
++ [[https://jaalonso.github.io/calculemus/en/posts/2026/12/23-subsucesion_creciente_de_sin_infinitos_picos/][Lean 4 challenge 41: If a sequence does not have infinitely many peaks, then it has an increasing subsequence]]. #LeanProver #LeanLang #Math #Lean4Challenge
+
 *** 22-Dic-26
 + [[https://verse-lab.org/papers/Vladimir-Gladshtein-PhD.pdf][Foundations and automation for verifying monadic programs]]. ~ Vladimir Gladshtein. #LeanProver #LeanLang #ITP #FunctionalProgramming
 + [[https://brianmingus.com/papers/enormous-finite-numbers.pdf][Enormous finite numbers in Lean]]. ~ Brian Mingus. #LeanProver #LeanLang
