@@ -94,6 +94,14 @@ its content.
 
 ** Diciembre 2026
 
+*** 24-Dic-26
++ [[https://doi.org/10.5281/zenodo.21435215][Learning Lean through architecture - Volume 1: Introduction to mathematical proofs and Lean 4]]. ~ Madhav Dhiman. #LeanProver #LeanLang #Logic #Math
++ [[https://doi.org/10.5281/zenodo.23073217][Learning Lean through architecture - Volume 2: The limits of automated proof]]. ~ Madhav Dhiman. #LeanProver #LeanLang #Logic #Math
++ [[https://github.com/tamnd/math3-lean][Lean 4 and Mathlib source of Math 3.0: a formal statement and a checked proof for each definition and theorem of the handbook]]. ~ Duc-Tam Nguyen. #LeanProver #Math
++ [[https://github.com/tamnd/math3][Math 3.0 is a handbook of all of mathematics, from counting to current research]]. ~ Duc-Tam Nguyen. #LeanProver #Math
++ [[https://math3.tamnd.com/read/][Read Math 3.0: All of mathematics, from counting to current research]]. ~ Duc-Tam Nguyen. #LeanProver #Math
++ [[https://culturacientifica.com/2026/12/23/el-rostro-humano-de-g-h-hardy/][El rostro humano del matemático G]]. H. Hardy. ~ Raúl Ibáñez. #Math
+
 *** 23-Dic-26
 + [[https://arxiv.org/abs/2612.34760][Formal theorem proving with Lean world models]]. ~ Lazar Milikic et al. #LeanProver #LeanLang #AI #Math
 + [[https://isa-afp.org/entries/Kirchhoff_Matrix_Tree.html][Kirchhoff's matrix-tree theorem (in Isabelle/HOL)]]. ~ Carles Marín. #IsabelleHOL #ITP #Math
