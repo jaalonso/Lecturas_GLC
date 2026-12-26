@@ -94,6 +94,10 @@ its content.
 
 ** Diciembre 2026
 
+*** 25-Dic-26
++ [[https://jaalonso.github.io/calculemus/posts/2026/12/25-subsucesion_decreciente_con_infinitos_picos/][Reto 42 de Lean 4: Si una sucesión tiene infinitos picos, entonces tiene una subsucesión decreciente]]. #LeanProver #LeanLang #Matemáticas #RetoLean4
++ [[https://jaalonso.github.io/calculemus/en/posts/2026/12/25-subsucesion_decreciente_con_infinitos_picos/][Lean 4 challenge 42: If a sequence has infinitely many peaks, then it has a decreasing subsequence]]. #LeanProver #LeanLang #Math #Lean4Challenge
+
 *** 24-Dic-26
 + [[https://doi.org/10.5281/zenodo.21435215][Learning Lean through architecture - Volume 1: Introduction to mathematical proofs and Lean 4]]. ~ Madhav Dhiman. #LeanProver #LeanLang #Logic #Math
 + [[https://doi.org/10.5281/zenodo.23073217][Learning Lean through architecture - Volume 2: The limits of automated proof]]. ~ Madhav Dhiman. #LeanProver #LeanLang #Logic #Math
