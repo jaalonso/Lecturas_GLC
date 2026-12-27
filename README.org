@@ -94,6 +94,13 @@ its content.
 
 ** Diciembre 2026
 
+*** 26-Dic-26
++ [[https://arxiv.org/abs/2612.35739][Machine-checked security and correctness verification of the pKVM hypervisor]]. ~ Xuheng Li, Elaine Li, Jason Nieh. #RocqProver #AI
++ [[https://artingh.com/posts/htc-adding-or-pats/index.html][Adding OrPatterns to HTC]]. ~ Artin Ghasivand. #Haskell #FunctionalProgramming
++ [[https://youtu.be/O3ISxXXZnMM][​How I use Haskell for 3D printing]]. ~ Joe Warren. #Haskell #FunctionalProgramming
++ [[https://discourse.haskell.org/t/fasths-a-vibe-coded-self-hosting-haskell-dialect-with-checked-native-stack-bounds/15403][FastHs: A vibe-coded, self-hosting Haskell dialect with checked native stack bounds]]. ~ Longlong Yang. #Haskell #FunctionalProgramming
++ [[https://www.tweag.io/blog/2026-12-24-over-engineered-data-structures-in-haskell/][Over-engineered data structures in Haskell]]. ~ Mathieu Montin. #Haskell #FunctionalProgramming
+
 *** 25-Dic-26
 + [[https://jaalonso.github.io/calculemus/posts/2026/12/25-subsucesion_decreciente_con_infinitos_picos/][Reto 42 de Lean 4: Si una sucesión tiene infinitos picos, entonces tiene una subsucesión decreciente]]. #LeanProver #LeanLang #Matemáticas #RetoLean4
 + [[https://jaalonso.github.io/calculemus/en/posts/2026/12/25-subsucesion_decreciente_con_infinitos_picos/][Lean 4 challenge 42: If a sequence has infinitely many peaks, then it has a decreasing subsequence]]. #LeanProver #LeanLang #Math #Lean4Challenge
