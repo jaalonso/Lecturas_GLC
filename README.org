@@ -94,6 +94,19 @@ its content.
 
 ** Diciembre 2026
 
+*** 28-Dic-26
++ [[https://jaalonso.github.io/calculemus/posts/2026/12/28-bolzano_weierstrass/][Reto 43 de Lean 4: Teorema de Bolzano-Weierstrass: toda sucesión acotada tiene una subsucesión de Cauchy]]. #LeanProver #LeanLang #Matemáticas #RetoLean4
++ [[https://jaalonso.github.io/calculemus/en/posts/2026/12/28-bolzano_weierstrass/][Lean 4 challenge 43: Bolzano-Weierstrass theorem: every bounded sequence has a Cauchy subsequence]]. #LeanProver #LeanLang #Math #Lean4Challenge
++ [[https://arxiv.org/abs/2612.40705][A proof of the density Hales-Jewett theorem]]. ~ Jan Hubička, Matěj Konečný, Stevo Todorčević. #LeanProver #LeanLang #AI4Math
++ [[https://eptcs.org/Published/ThEdu25-26/Proceedings.pdf#page=41][Tutte’s theorem: a use case of learning how to formalize mathematics for large libraries]]. ~ Pim Otte. #LeanProver #LeanLang #Math
++ [[https://arxiv.org/abs/2612.39012][On a representation for the half-sum of products]]. ~ Kapitonets Kirill. #LeanProver #LeanLang #ITP #Math
++ [[https://arxiv.org/abs/2612.39753][The strong Littlewood conjecture for every n and a simpler inverse theorem]]. ~ Abdulaziz E. Alsalem. #LeanProver #LeanLang #ITP #Math
++ [[https://eptcs.org/Published/ThEdu25-26/Proceedings.pdf#page=63][Teaching Isabelle to secondary-school students: a case study]]. ~ Paul Baumgartner, Daniel Luckhardt. #IsabelleHOL #ITP #Teaching
++ [[https://eptcs.org/Published/ThEdu25-26/Proceedings.pdf#page=74][MiniHOL: A minimal object logic for teaching practical formalisation work in Isabelle/HOL]]. ~ Terru Stübinger Henriette Färber. #IsabelleHOL #Teaching
++ [[https://eptcs.org/Published/ThEdu25-26/Proceedings.pdf#page=87][CoreCalc: A core sequent calculus tool]]. ~ Jørgen Villadsen. #IsabelleHOL #Teaching
++ [[https://jaalonso.github.io/vestigium/posts/2026/12/28-weekly_reads/][Lecturas de la semana: 21 dic – 27 dic 2026]]. #AI #CompSci #FunctionalProgramming #Haskell #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Logic #Math #RetoLean4 #RocqProver
++ [[https://jaalonso.github.io/vestigium/en/posts/2026/12/28-weekly_reads/][Weekly reads: Dec 21 – Dec 27, 2026]]. #AI #CompSci #FunctionalProgramming #Haskell #IsabelleHOL #ITP #Lean4Challenge #LeanProver #Logic #Math #RetoLean4 #RocqProver
+
 *** 26-Dic-26
 + [[https://arxiv.org/abs/2612.35739][Machine-checked security and correctness verification of the pKVM hypervisor]]. ~ Xuheng Li, Elaine Li, Jason Nieh. #RocqProver #AI
 + [[https://artingh.com/posts/htc-adding-or-pats/index.html][Adding OrPatterns to HTC]]. ~ Artin Ghasivand. #Haskell #FunctionalProgramming
