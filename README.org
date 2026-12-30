@@ -94,6 +94,10 @@ its content.
 
 ** Diciembre 2026
 
+*** 29-Dic-26
++ [[https://francopasut.netlify.app/post/org_mode_ia/][Org Mode in the Age of AI]]. ~ Franco Pasut. #Emacs #OrgMode #AI #LLMs
++ [[https://lispm.ai/agent/][An AI agent harness inside GNU Emacs]]. ~ LispM. #Emacs #AI
+
 *** 28-Dic-26
 + [[https://jaalonso.github.io/calculemus/posts/2026/12/28-bolzano_weierstrass/][Reto 43 de Lean 4: Teorema de Bolzano-Weierstrass: toda sucesión acotada tiene una subsucesión de Cauchy]]. #LeanProver #LeanLang #Matemáticas #RetoLean4
 + [[https://jaalonso.github.io/calculemus/en/posts/2026/12/28-bolzano_weierstrass/][Lean 4 challenge 43: Bolzano-Weierstrass theorem: every bounded sequence has a Cauchy subsequence]]. #LeanProver #LeanLang #Math #Lean4Challenge
