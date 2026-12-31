@@ -94,6 +94,17 @@ its content.
 
 ** Diciembre 2026
 
+*** 30-Dic-26
++ [[https://arxiv.org/abs/2612.47156][PhaseRetrieval: a Lean 4 library]]. ~ Steffen Carstensen, Jesús Illescas-Fiorito. #LeanProver #LeanLang #AI4Math
++ [[https://github.com/RWTHAnalysisApplications/PhaseRetrieval][PhaseRetrieval: A Phase Retrieval library for results in Lean]]. ~ Steffen Carstensen, Jesús Illescas-Fiorito. #LeanProver #LeanLang #AI4Math
++ [[https://github.com/Millillion/verify-lean-theorem][An AI agent skill that verifies beyond a reasonable doubt that a Lean theorem both says what is claimed and is proven]]. ~ Jordan Last. #LeanProver #LeanLang #AI4Math
++ [[https://jaalonso.github.io/calculemus/posts/2026/12/30-suma_primeros_impares/][Reto 44 de Lean 4: La suma de los n primeros impares es n²]]. #LeanProver #LeanLang #Matemáticas #RetoLean4
++ [[https://jaalonso.github.io/calculemus/en/posts/2026/12/30-suma_primeros_impares/][Lean 4 challenge 44: The sum of the first n odd numbers is n²]]. #LeanProver #LeanLang #Math #Lean4Challenge
++ [[https://rodrigogribeiro.github.io/blog/2026/constructing-the-rationals/][Constructing the number systems in Agda, part 2: the rationals]]. ~ Rodrigo Geraldo Ribeiro. #Agda #ITP #Math
++ [[https://stng.substack.com/p/prove-responsibly-in-2027][Prove responsibly in 2027 (Please measure what matters for formal assurance)]]. ~ Adam Chlipala. #ITP #AI #FormalMethods
++ [[https://jaalonso.github.io/vestigium/ https://jaalonso.github.io/vestigium/posts/2026/12/30-la-trampa-de-las-lineas-de-codigo-en-pruebas-por-que-menos-es-mas/][La trampa de las líneas de código en pruebas: por qué menos es más]]. #ITP #AI #FormalMethods
++ [[https://jaalonso.github.io/vestigium/en/posts/2026/12/30-la-trampa-de-las-lineas-de-codigo-en-pruebas-por-que-menos-es-mas/][The lines-of-code trap in proofs: why less is more]]. #ITP #AI #FormalMethods
+
 *** 29-Dic-26
 + [[https://francopasut.netlify.app/post/org_mode_ia/][Org Mode in the Age of AI]]. ~ Franco Pasut. #Emacs #OrgMode #AI #LLMs
 + [[https://lispm.ai/agent/][An AI agent harness inside GNU Emacs]]. ~ LispM. #Emacs #AI
