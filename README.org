@@ -94,6 +94,13 @@ its content.
 
 ** Diciembre 2026
 
+*** 31-Dic-26
++ [[https://atlas.reaslab.io/reaslib/index.html][ReasLib: a shared mathematical library that integrates independently developed Lean formalizations by unifying definitions and reusing theorems across projects]]. #LeanProver #LeanLang #ITP #AI4Math
++ [[https://atlas.reaslab.io][ReasAtlas: a mathematical knowledge graph that connects mathematical literature with Lean formalizations]]. #LeanProver #LeanLang #ITP #AI4Math
++ [[https://isa-afp.org/entries/Bruck_Ryser_Chowla.html][The Bruck-Ryser-Chowla theorem (in Isabelle/HOL)]]. ~ Craig Feinstein. #IsabelleHOL #ITP #Math
++ [[https://isa-afp.org/entries/Heavy_Tail_Sums.html][Tails of sums, products and random sums of regularly varying random variables (in Isabelle/HOL)]]. ~ Carles Marín. #IsabelleHOL #ITP #Math
++ [[https://sperixlabs.org/post/2026/09/agents-cant-bluff-a-kernel-teaching-ai-to-prove-gauss-in-five-proof-systems/][Agents can’t bluff a kernel: Teaching AI to prove Gauss in five proof systems (Evaluating autonomous AI agents against five formal proof and model-checking kernels — Rocq, HOL4, Lean 4, Bend, and TLA+ TLC — on Gauss's sum)]]. ~ Justice Owusu Agyemang. #AI4Math #LeanProver #RocqProver #HOL4
+
 *** 30-Dic-26
 + [[https://arxiv.org/abs/2612.47156][PhaseRetrieval: a Lean 4 library]]. ~ Steffen Carstensen, Jesús Illescas-Fiorito. #LeanProver #LeanLang #AI4Math
 + [[https://github.com/RWTHAnalysisApplications/PhaseRetrieval][PhaseRetrieval: A Phase Retrieval library for results in Lean]]. ~ Steffen Carstensen, Jesús Illescas-Fiorito. #LeanProver #LeanLang #AI4Math
