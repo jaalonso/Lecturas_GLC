@@ -10,6 +10,8 @@ At the end of each article you will find tags related to the systems it uses or
 its content.
 
 * Content                                                                      :TOC:
+- [[#lecturas-del-año-2027][Lecturas del año 2027]]
+  - [[#enero-2027][Enero 2027]]
 - [[#lecturas-del-año-2026][Lecturas del año 2026]]
   - [[#diciembre-2026][Diciembre 2026]]
   - [[#noviembre-2026][Noviembre 2026]]
@@ -89,6 +91,15 @@ its content.
   - [[#febrero-2021][Febrero 2021]]
   - [[#enero-2021][Enero 2021]]
 - [[#lecturas-anteriores][Lecturas anteriores]]
+
+* Lecturas del año 2027
+
+** Enero 2027
+
+*** 01-Ene-27
++ [[https://jaalonso.github.io/calculemus/posts/2027/01/01-suma_potencias_de_dos/][Reto 45 de Lean 4: 1 + 2⁰ + 2¹ + … + 2ⁿ = 2ⁿ⁺¹]]. #LeanProver #LeanLang #Matemáticas #RetoLean4
++ [[https://jaalonso.github.io/calculemus/en/posts/2027/01/01-suma_potencias_de_dos/][Lean 4 challenge 45: 1 + 2⁰ + 2¹ + … + 2ⁿ = 2ⁿ⁺¹]]. #LeanProver #LeanLang #Math #Lean4Challenge
++ [[https://arxiv.org/abs/2612.44904][Directing an AI agent to verify deployed C: A case study on GNU gzip in Isabelle/HOL]]. ~ Tjark Weber. #Isabelle #ITP #AI
 
 * Lecturas del año 2026
 
